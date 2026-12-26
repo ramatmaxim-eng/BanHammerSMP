@@ -1,0 +1,9 @@
+hunt-duration-seconds: 3600
+unban-duration-seconds: 1800
+enforce-weekend-window: false
+weekend-start-hour: 12
+weekend-end-hour: 22
+
+discord:
+  enabled: false
+  webhook-url: ""

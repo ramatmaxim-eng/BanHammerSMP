@@ -1,0 +1,12 @@
+name: BanHammerSMP
+version: 1.0.0
+main: fr.chillsmp.banhammer.BanHammerPlugin
+api-version: "1.21"
+commands:
+  hammer:
+    description: Gestion des bannisseurs et débannisseurs
+    usage: /hammer <giveban|giveunban|list|status|reload> [joueur]
+    permission: banhammer.admin
+permissions:
+  banhammer.admin:
+    default: op
